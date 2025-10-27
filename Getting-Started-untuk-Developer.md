@@ -1,5 +1,3 @@
-# Getting Started untuk Developer
-
 ## Quick Start
 
 ### Requirements
